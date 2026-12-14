@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jurisprudencia penal de la Corte Constitucional del Ecuador · Buscador</title>
+<meta name="description" content="Buscador curado y verificado de sentencias y autos de la Corte Constitucional del Ecuador en materia penal: regla que fijan, normas del COIP y enlace oficial.">
+<style>
+:root{--ink:#1d1f24;--muted:#5d6470;--line:#e3e5ea;--bg:#f7f7f8;--card:#fff;--acc:#7a1f2b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:32px 20px 28px}
+header .in,main{max-width:920px;margin:0 auto}
+h1{margin:0 0 6px;font-size:26px;letter-spacing:-.01em}
+header p{margin:0;color:#c9ccd3;font-size:15px}
+main{padding:20px}
+.controles{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+input,select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+input{flex:1 1 280px}
+.cuenta{color:var(--muted);font-size:14px;margin:0 0 12px}
+.ficha{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px}
+.ficha h2{margin:0 0 4px;font-size:18px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+.tags span{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin:0 6px 6px 0;color:var(--muted)}
+.ficha p{margin:8px 0}
+a{color:var(--acc)}
+footer{max-width:920px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Jurisprudencia penal de la Corte Constitucional del Ecuador</h1>
+  <p>Fichas verificadas: qué regla fija cada decisión, qué normas toca y enlace al documento oficial.</p>
+</div></header>
+<main>
+  <div class="controles">
+    <input id="q" type="search" placeholder="Buscar: casación, abreviado, 20 días, art. 657…" aria-label="Buscar">
+    <select id="tema" aria-label="Filtrar por tema"><option value="">Todos los temas</option></select>
+  </div>
+  <p class="cuenta" id="cuenta"></p>
+  <div id="lista"></div>
+</main>
+<footer>
+  Proyecto de <a href="https://boris.aguirrecarrion.com/">Abg. Boris Aguirre Carrión</a> · <a href="https://aguirrecarrion.com/articulos/">Consorcio Jurídico Aguirre Carrión</a>.
+  Cada ficha es un resumen propio: lo que vale es el texto oficial de la Corte Constitucional, enlazado en cada caso. Contenido informativo; no constituye asesoría legal.
+  Código en <a href="https://github.com/borispavel/jurisprudencia-penal-cc-ecuador">GitHub</a>.
+</footer>
+<script>
+let datos=[];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function pintar(){
+  const q=norm(document.getElementById('q').value.trim());
+  const t=document.getElementById('tema').value;
+  const res=datos.filter(s=>(!t||s.temas.includes(t))&&(!q||norm([s.id,s.accion,s.regla,s.temas.join(' '),s.normas.join(' ')].join(' ')).includes(q)));
+  document.getElementById('cuenta').textContent=res.length+' de '+datos.length+' decisiones';
+  document.getElementById('lista').innerHTML=res.map(s=>
+    '<article class="ficha"><h2>'+esc(s.tipo)+' '+esc(s.id)+'</h2>'+
+    '<div class="meta">'+esc(s.accion)+' · '+esc(s.fecha.split('-').reverse().join('-'))+'</div>'+
+    '<div class="tags">'+s.temas.concat(s.normas).map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>'+
+    '<p>'+esc(s.regla)+'</p>'+
+    (s.enlace?'<a href="'+esc(s.enlace)+'" target="_blank" rel="noopener">Documento oficial (Corte Constitucional)</a>':'')+
+    '</article>').join('');
+}
+fetch('data/sentencias.json').then(r=>r.json()).then(j=>{
+  datos=j.sentencias.sort((a,b)=>b.fecha.localeCompare(a.fecha));
+  const temas=[...new Set(datos.flatMap(s=>s.temas))].sort();
+  document.getElementById('tema').innerHTML+=temas.map(t=>'<option>'+esc(t)+'</option>').join('');
+  pintar();
+}).catch(()=>{document.getElementById('cuenta').textContent='No se pudo cargar la base de datos.'});
+document.getElementById('q').addEventListener('input',pintar);
+document.getElementById('tema').addEventListener('change',pintar);
+</script>
+</body>
+</html>

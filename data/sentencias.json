@@ -1,0 +1,221 @@
+{
+  "actualizado": "2026-12-13",
+  "fuente": "Corte Constitucional del Ecuador (esacc.corteconstitucional.gob.ec)",
+  "sentencias": [
+    {
+      "id": "8-19-IN/21",
+      "tipo": "Sentencia",
+      "accion": "Acción pública de inconstitucionalidad",
+      "fecha": "2021-12-08",
+      "temas": [
+        "Casación penal",
+        "Doble conforme"
+      ],
+      "normas": [
+        "COIP art. 656",
+        "COIP art. 657",
+        "Constitución art. 76 num. 7 lit. m"
+      ],
+      "regla": "Declaró inconstitucional, por la forma, la Resolución 10-2015 de la Corte Nacional, que permitía inadmitir casaciones penales revisando solo el escrito, porque se apoyó en una fase de admisión que el COIP no prevé. Reconoció además el derecho a que otro tribunal revise la primera condena dictada en casación (doble conforme).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic5NTJmY2RhZS1hMWFhLTQ3YjgtYjEyNS02NmVjOGI4MzJmMjEucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "2890-19-EP/23",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2023-06-28",
+      "temas": [
+        "Casación penal",
+        "Derecho a recurrir"
+      ],
+      "normas": [
+        "COIP art. 657",
+        "Constitución art. 76 num. 7 lit. m"
+      ],
+      "regla": "La casación penal no tiene etapa de admisibilidad previa: el recurso se fundamenta y se decide en audiencia. Inadmitirlo sin audiencia vulnera el derecho a recurrir (párrs. 31 y 34).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlOTFmNzE4MC1lM2UyLTQxZjQtOTE2OS01ZmE5MGQxOTY5YjgucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "874-21-EP/25",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2025-07-03",
+      "temas": [
+        "Casación penal",
+        "Derecho a recurrir"
+      ],
+      "normas": [
+        "COIP art. 657"
+      ],
+      "regla": "Reitera que la inadmisión de una casación penal sin audiencia vulnera el derecho a recurrir.",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiJiNDI3OTc3Yi04YmYwLTRhMmMtOWMzOS05ZWZmY2M4MDk5YjMucGRmIn0=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "1776-21-EP/24",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2024-06-27",
+      "temas": [
+        "Casación penal",
+        "Plazos"
+      ],
+      "normas": [
+        "COIP art. 657 num. 1"
+      ],
+      "regla": "Un recurso de casación presentado fuera del término de 5 días hábiles no se salva por la regla de que la casación se decide en audiencia.",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiI4Njc3YjA5Yi1jMWQzLTQ4NzUtYTg5ZC1lNDBiNDAwMDJmZGMucGRmIn0=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "2419-19-EP/24",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2024-01-24",
+      "temas": [
+        "Recurso de revisión",
+        "Prueba nueva"
+      ],
+      "normas": [
+        "COIP art. 658",
+        "COIP art. 659"
+      ],
+      "regla": "La revisión es un recurso extraordinario limitado a causales expresas, de competencia exclusiva de la Corte Nacional (párr. 22). A diferencia de la casación, la ley crea un filtro: el escrito no fundamentado puede inadmitirse sin audiencia (párr. 21). Pedir que se revaloren pruebas ya practicadas, sin prueba nueva, lleva a la inadmisión (párrs. 32 y 34). No encontró vulneración de derechos.",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxNGUzZDZiZC1mNmVmLTQ5ZWEtYWFiOS01MWEzNDk2YWQxZTYucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "2286-19-EP/24",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2024-03-13",
+      "temas": [
+        "Recurso de revisión",
+        "Prueba nueva",
+        "Motivación"
+      ],
+      "normas": [
+        "COIP art. 658"
+      ],
+      "regla": "Una pericia pedida en revisión con una «genérica alusión» a que demostraría la verdad, sin vincularla a la causal, fue declarada impertinente; la decisión tuvo motivación suficiente y la Corte desestimó la acción (párrs. 23 a 25).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic4YTU1ZGU3ZS02Yjg2LTRmYzQtYmI4YS01OTk1NzZhYzE1YzAucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "1967-14-EP/20",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2020-02-13",
+      "temas": [
+        "Acción extraordinaria de protección",
+        "Admisibilidad"
+      ],
+      "normas": [
+        "LOGJCC art. 62 num. 1"
+      ],
+      "regla": "Para que una demanda de acción extraordinaria de protección tenga un argumento completo debe contener tesis, base fáctica y justificación jurídica que muestre por qué el acto vulnera el derecho de forma directa e inmediata (párr. 18).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZTIwMjMiLCJ1dWlkIjoiNDVkZTgyNmEtZGQ3Mi00YzAyLTg1YWItNjg5MGJhMWYzNWY4LnBkZiJ9",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "1852-21-EP/25",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2025-02-14",
+      "temas": [
+        "Motivación"
+      ],
+      "normas": [
+        "Constitución art. 76 num. 7 lit. l"
+      ],
+      "regla": "Reitera el criterio de la sentencia 1158-17-EP/21: la garantía de motivación exige fundamentación normativa y fáctica suficiente, y se respeta aunque el razonamiento no sea correcto; el error de fondo se corrige por los recursos del proceso (párrs. 15 a 17).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiIwYzQxNTFhNC0xNzMzLTRiNTUtYTFlOS05N2ZmYTU3OGU0MWEucGRmIn0=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "1917-15-EP/21",
+      "tipo": "Sentencia",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2021-12-21",
+      "temas": [
+        "Procedimiento abreviado",
+        "Consentimiento"
+      ],
+      "normas": [
+        "COIP art. 635",
+        "COIP art. 636",
+        "COIP art. 637"
+      ],
+      "regla": "En el procedimiento abreviado el juez debe ejercer un control estricto del debido proceso: verificar que el consentimiento sea libre de amenazas, no solo con preguntas cerradas de sí o no, y con tiempo suficiente para su plena comprensión (párr. 24).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkOTI3YTM2ZS0xOTMzLTQ3MWQtYmUyNy0wZGVkYzMzOTViYWYucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "56-22-IN/26",
+      "tipo": "Sentencia",
+      "accion": "Acción pública de inconstitucionalidad",
+      "fecha": "2026-04-23",
+      "temas": [
+        "Acción extraordinaria de protección",
+        "Medidas cautelares"
+      ],
+      "normas": [
+        "LOGJCC art. 27"
+      ],
+      "regla": "Desestimó la demanda contra el último inciso del art. 27 de la LOGJCC: no proceden medidas cautelares interpuestas dentro de la acción extraordinaria de protección, y su admisión no suspende la sentencia impugnada.",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiIxMjE5ZmJhNy1kMGI1LTQ3YWUtYTY2Yy04NjVhMDlhMTdkYWQucGRmIn0=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "452-24-EP",
+      "tipo": "Auto de admisión",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2024-06-05",
+      "temas": [
+        "Acción extraordinaria de protección",
+        "Plazos"
+      ],
+      "normas": [
+        "LOGJCC art. 60"
+      ],
+      "regla": "El término de 20 días para presentar la acción extraordinaria de protección se cuenta en días hábiles: la Sala de Admisión descontó el feriado y declaró oportuna una demanda presentada el día 20 hábil (nota 5).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2FkbWlzaW9uMjAyNCcsIHV1aWQ6JzQ3OTIzNWU4LTUwZTItNDdhNC05NTg2LTE4ZmEzOTBjZWJiNC5wZGYnfQ==",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "1265-21-EP",
+      "tipo": "Auto",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2022-01-14",
+      "temas": [
+        "Acción extraordinaria de protección",
+        "Plazos"
+      ],
+      "normas": [
+        "LOGJCC art. 60"
+      ],
+      "regla": "Corrige una inadmisión porque se contabilizaron días no hábiles del receso judicial en el término de 20 días (párr. 10).",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiZWJjNzdjOC1kNWIzLTQzN2EtOGIzOS1jN2U4MWJmNzZmZTcucGRmJ30=",
+      "verificado": "2026-12-13"
+    },
+    {
+      "id": "2224-22-EP",
+      "tipo": "Auto de admisión",
+      "accion": "Acción extraordinaria de protección",
+      "fecha": "2022-11-11",
+      "temas": [
+        "Acción extraordinaria de protección",
+        "Plazos"
+      ],
+      "normas": [
+        "LOGJCC art. 60",
+        "Reglamento de Sustanciación art. 46"
+      ],
+      "regla": "Si se pidió a tiempo aclaración o ampliación, la decisión se ejecutoría con la notificación del auto que la resuelve, y desde ahí corre el término de 20 días.",
+      "enlace": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic5NmRiN2EzNy01ZWZjLTRlMDgtYjI2OC1iMDBjNWYxNTk3NmYucGRmJ30=",
+      "verificado": "2026-12-13"
+    }
+  ]
+}
